@@ -1,0 +1,22 @@
+data structures and algorithms,1002,false
+introduction to computer science,1003,false
+database management systems,1005,false
+operating systems concepts,1006,false
+computer networks,1007,false
+artificial intelligence: a modern approach,1009,false
+web development with java,1010,false
+object-oriented programming in java,1011,false
+clean code,1013,false
+the pragmatic programmer,1014,false
+computer organization and architecture,1015,false
+discrete mathematics,1016,false
+calculus and analytical geometry,1017,false
+linear algebra,1018,false
+physics for scientists and engineers,1019,false
+introduction to cuber security,1020,false
+java programming fundamentals,1001,true
+digital logic design,1004,true
+software engineering,1008,true
+python crash course,1012,true
+atomic habits,1023,false
+al chemy,1021,false

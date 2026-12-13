@@ -1,0 +1,4 @@
+ali khan,l1f25bsse0009,java programming fundamentals,1001,01-06-2026,10-06-2026
+sara ahmed,l1f23bscs0013,digital logic design,1004,05-06-2026,09-07-2026
+hassan raza,l1f24bsse0098,software engineering,1008,08-06-2026,28-06-2026
+fatima noor,l1f22bsmc0123,python crash course,1012,10-06-2026,15-06-2026
