@@ -1,0 +1,410 @@
+/*
+ * University Life OS
+ * layout.css
+ *
+ * Defines the main application layout.
+ */
+
+.app-shell {
+    min-height: 100vh;
+}
+
+/* =========================
+   SIDEBAR
+========================= */
+
+.sidebar {
+    position: fixed;
+    inset: 0 auto 0 0;
+
+    width: var(--sidebar-width);
+
+    display: flex;
+    flex-direction: column;
+
+    background: var(--surface);
+    border-right: 1px solid var(--border);
+
+    z-index: 1040;
+}
+
+.sidebar-brand {
+    min-height: var(--topbar-height);
+
+    display: flex;
+    align-items: center;
+    gap: 12px;
+
+    padding: 16px 20px;
+
+    border-bottom: 1px solid var(--border);
+}
+
+.brand-icon {
+    width: 42px;
+    height: 42px;
+
+    display: grid;
+    place-items: center;
+
+    background: var(--primary);
+    color: white;
+
+    border-radius: 12px;
+
+    font-size: 1.15rem;
+}
+
+.brand-name {
+    margin: 0;
+    font-size: 0.95rem;
+}
+
+.brand-subtitle {
+    color: var(--text-muted);
+    font-size: 0.72rem;
+}
+
+.sidebar-nav {
+    flex: 1;
+    padding: 22px 14px;
+}
+
+.nav-section-title {
+    margin: 0 10px 10px;
+
+    color: var(--text-muted);
+    font-size: 0.68rem;
+    font-weight: 700;
+    letter-spacing: 0.09em;
+    text-transform: uppercase;
+}
+
+.nav-link {
+    width: 100%;
+
+    display: flex;
+    align-items: center;
+    gap: 12px;
+
+    margin-bottom: 5px;
+    padding: 11px 13px;
+
+    background: transparent;
+    color: var(--text-secondary);
+
+    border: 0;
+    border-radius: 10px;
+
+    text-align: left;
+
+    transition:
+        background var(--transition),
+        color var(--transition),
+        transform var(--transition);
+}
+
+.nav-link i {
+    width: 20px;
+    font-size: 1rem;
+}
+
+.nav-link:hover {
+    background: #f4f4fb;
+    color: var(--primary);
+}
+
+.nav-link.active {
+    background: var(--primary-soft);
+    color: var(--primary);
+    font-weight: 600;
+}
+
+.sidebar-footer {
+    padding: 16px;
+    border-top: 1px solid var(--border);
+}
+
+.semester-badge {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+
+    padding: 10px 12px;
+
+    background: var(--background);
+    border-radius: 10px;
+
+    color: var(--text-secondary);
+    font-size: 0.82rem;
+}
+
+/* =========================
+   MAIN WRAPPER
+========================= */
+
+.main-wrapper {
+    min-height: 100vh;
+    margin-left: var(--sidebar-width);
+
+    display: flex;
+    flex-direction: column;
+}
+
+/* =========================
+   TOPBAR
+========================= */
+
+.topbar {
+    position: sticky;
+    top: 0;
+    z-index: 1020;
+
+    min-height: var(--topbar-height);
+
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+
+    padding: 14px 30px;
+
+    background: rgba(255, 255, 255, 0.94);
+    border-bottom: 1px solid var(--border);
+
+    backdrop-filter: blur(12px);
+}
+
+.topbar-page-info {
+    display: flex;
+    flex-direction: column;
+}
+
+.topbar-label {
+    color: var(--text-muted);
+    font-size: 0.7rem;
+    text-transform: uppercase;
+    letter-spacing: 0.08em;
+}
+
+.topbar-page-info strong {
+    font-size: 0.95rem;
+}
+
+.topbar-actions {
+    display: flex;
+    align-items: center;
+    gap: 14px;
+}
+
+.icon-button,
+.mobile-menu-button {
+    width: 40px;
+    height: 40px;
+
+    display: grid;
+    place-items: center;
+
+    background: transparent;
+    color: var(--text-secondary);
+
+    border: 1px solid var(--border);
+    border-radius: 10px;
+
+    transition: all var(--transition);
+}
+
+.icon-button:hover,
+.mobile-menu-button:hover {
+    background: var(--primary-soft);
+    color: var(--primary);
+    border-color: #d8d8fa;
+}
+
+.mobile-menu-button {
+    display: none;
+}
+
+.student-profile {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+
+.avatar {
+    width: 38px;
+    height: 38px;
+
+    display: grid;
+    place-items: center;
+
+    background: var(--primary-soft);
+    color: var(--primary);
+
+    border-radius: 50%;
+
+    font-size: 0.78rem;
+    font-weight: 700;
+}
+
+.student-info {
+    display: flex;
+    flex-direction: column;
+}
+
+.student-info strong {
+    font-size: 0.8rem;
+}
+
+.student-info span {
+    color: var(--text-muted);
+    font-size: 0.7rem;
+}
+
+/* =========================
+   MAIN CONTENT
+========================= */
+
+.main-content {
+    flex: 1;
+    width: 100%;
+    max-width: 1500px;
+
+    margin: 0 auto;
+    padding: 32px;
+}
+
+.app-section {
+    display: none;
+}
+
+.app-section.active {
+    display: block;
+}
+
+.page-header {
+    margin-bottom: 28px;
+}
+
+.page-header-with-action {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 20px;
+}
+
+.page-header p {
+    margin: 7px 0 0;
+}
+
+.eyebrow {
+    display: block;
+
+    margin-bottom: 6px;
+
+    color: var(--primary);
+    font-size: 0.67rem;
+    font-weight: 800;
+    letter-spacing: 0.1em;
+}
+
+/* =========================
+   FOOTER
+========================= */
+
+.app-footer {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+
+    gap: 20px;
+
+    padding: 20px 32px;
+
+    border-top: 1px solid var(--border);
+
+    color: var(--text-muted);
+    font-size: 0.75rem;
+}
+
+/* =========================
+   MOBILE OVERLAY
+========================= */
+
+.sidebar-overlay {
+    display: none;
+}
+
+@media (max-width: 991.98px) {
+
+    .sidebar {
+        transform: translateX(-100%);
+        transition: transform 220ms ease;
+        box-shadow: var(--shadow-md);
+    }
+
+    .sidebar.open {
+        transform: translateX(0);
+    }
+
+    .sidebar-overlay.visible {
+        position: fixed;
+        inset: 0;
+
+        display: block;
+
+        background: rgba(20, 20, 30, 0.35);
+
+        z-index: 1030;
+    }
+
+    .main-wrapper {
+        margin-left: 0;
+    }
+
+    .mobile-menu-button {
+        display: grid;
+    }
+
+    .topbar {
+        padding: 12px 18px;
+    }
+
+    .topbar-page-info {
+        margin-right: auto;
+        margin-left: 12px;
+    }
+
+    .main-content {
+        padding: 24px 18px;
+    }
+}
+
+@media (max-width: 575.98px) {
+
+    .student-info {
+        display: none;
+    }
+
+    .topbar {
+        min-height: 66px;
+    }
+
+    .main-content {
+        padding: 22px 14px;
+    }
+
+    .page-header-with-action {
+        align-items: flex-start;
+        flex-direction: column;
+    }
+
+    .page-header-with-action .btn {
+        width: 100%;
+    }
+
+    .app-footer {
+        flex-direction: column;
+        align-items: flex-start;
+        padding: 18px 14px;
+    }
+}

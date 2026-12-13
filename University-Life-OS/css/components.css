@@ -1,0 +1,588 @@
+/*
+ * University Life OS
+ * components.css
+ *
+ * Application-specific UI components.
+ */
+
+/* =========================
+   CONTENT CARDS
+========================= */
+
+.content-card {
+    padding: 22px;
+
+    background: var(--surface);
+    border: 1px solid var(--border);
+    border-radius: var(--radius-md);
+
+    box-shadow: var(--shadow-sm);
+}
+
+.card-header-custom {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+
+    gap: 16px;
+
+    margin-bottom: 20px;
+}
+
+/* =========================
+   STAT CARDS
+========================= */
+
+.stat-card {
+    height: 100%;
+
+    display: flex;
+    flex-direction: column;
+
+    padding: 20px;
+
+    background: var(--surface);
+    border: 1px solid var(--border);
+    border-radius: var(--radius-md);
+
+    box-shadow: var(--shadow-sm);
+}
+
+.stat-card > span {
+    color: var(--text-secondary);
+    font-size: 0.8rem;
+    font-weight: 600;
+}
+
+.stat-card strong {
+    margin: 7px 0 2px;
+
+    color: var(--text-primary);
+    font-size: 1.9rem;
+    line-height: 1;
+}
+
+.stat-card small {
+    color: var(--text-muted);
+    font-size: 0.72rem;
+}
+
+.stat-card-primary {
+    background: var(--primary);
+    border-color: var(--primary);
+}
+
+.stat-card-primary > span,
+.stat-card-primary strong,
+.stat-card-primary small {
+    color: white;
+}
+
+/* =========================
+   COURSE CARDS
+========================= */
+
+.course-card {
+    height: 100%;
+
+    display: flex;
+    flex-direction: column;
+
+    padding: 20px;
+
+    background: var(--surface);
+    border: 1px solid var(--border);
+    border-radius: var(--radius-md);
+
+    box-shadow: var(--shadow-sm);
+
+    transition:
+        transform var(--transition),
+        box-shadow var(--transition);
+}
+
+.course-card:hover {
+    transform: translateY(-2px);
+    box-shadow: var(--shadow-md);
+}
+
+.course-code {
+    color: var(--primary);
+    font-size: 0.72rem;
+    font-weight: 800;
+    letter-spacing: 0.05em;
+}
+
+.course-card h3 {
+    margin-top: 6px;
+}
+
+.course-meta {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+
+    gap: 12px;
+
+    margin: 18px 0;
+}
+
+.course-meta-item {
+    display: flex;
+    flex-direction: column;
+}
+
+.course-meta-item span:first-child {
+    color: var(--text-muted);
+    font-size: 0.68rem;
+}
+
+.course-meta-item span:last-child {
+    color: var(--text-primary);
+    font-size: 0.8rem;
+    font-weight: 600;
+}
+
+.course-actions {
+    display: flex;
+    gap: 8px;
+    margin-top: auto;
+}
+
+/* =========================
+   CLASS ITEMS
+========================= */
+
+.class-item {
+    display: flex;
+    align-items: center;
+
+    gap: 16px;
+
+    padding: 14px 0;
+
+    border-bottom: 1px solid var(--border);
+}
+
+.class-item:last-child {
+    border-bottom: 0;
+}
+
+.class-time {
+    min-width: 92px;
+
+    color: var(--text-secondary);
+    font-size: 0.76rem;
+    font-weight: 700;
+}
+
+.class-info {
+    flex: 1;
+}
+
+.class-info strong {
+    display: block;
+    font-size: 0.85rem;
+}
+
+.class-info span {
+    color: var(--text-muted);
+    font-size: 0.72rem;
+}
+
+.class-room {
+    color: var(--text-secondary);
+    font-size: 0.75rem;
+}
+
+/* =========================
+   TASK ITEMS
+========================= */
+
+.task-item {
+    display: flex;
+    align-items: flex-start;
+
+    gap: 12px;
+
+    padding: 14px;
+
+    background: var(--background);
+    border-radius: 10px;
+
+    transition: background var(--transition);
+}
+
+.task-item + .task-item {
+    margin-top: 10px;
+}
+
+.task-item:hover {
+    background: #f1f2f8;
+}
+
+.task-check {
+    width: 20px;
+    height: 20px;
+
+    flex-shrink: 0;
+
+    margin-top: 2px;
+}
+
+.task-content {
+    min-width: 0;
+    flex: 1;
+}
+
+.task-content strong {
+    display: block;
+
+    font-size: 0.82rem;
+
+    overflow: hidden;
+    text-overflow: ellipsis;
+    white-space: nowrap;
+}
+
+.task-content span {
+    color: var(--text-muted);
+    font-size: 0.7rem;
+}
+
+.task-completed strong {
+    color: var(--text-muted);
+    text-decoration: line-through;
+}
+
+.task-actions {
+    display: flex;
+    gap: 5px;
+}
+
+.priority-badge,
+.status-badge {
+    display: inline-flex;
+    align-items: center;
+
+    padding: 4px 8px;
+
+    border-radius: 999px;
+
+    font-size: 0.64rem;
+    font-weight: 700;
+}
+
+.priority-high {
+    background: var(--danger-soft);
+    color: var(--danger);
+}
+
+.priority-medium {
+    background: var(--warning-soft);
+    color: var(--warning);
+}
+
+.priority-low {
+    background: var(--success-soft);
+    color: var(--success);
+}
+
+.status-pending {
+    background: #f1f1f4;
+    color: var(--text-secondary);
+}
+
+.status-in-progress {
+    background: var(--primary-soft);
+    color: var(--primary);
+}
+
+.status-completed {
+    background: var(--success-soft);
+    color: var(--success);
+}
+
+/* =========================
+   ATTENDANCE
+========================= */
+
+.attendance-item {
+    margin-bottom: 20px;
+}
+
+.attendance-item:last-child {
+    margin-bottom: 0;
+}
+
+.attendance-header {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+
+    margin-bottom: 8px;
+}
+
+.attendance-course {
+    font-size: 0.82rem;
+    font-weight: 700;
+}
+
+.attendance-percent {
+    font-size: 0.8rem;
+    font-weight: 800;
+}
+
+.attendance-progress {
+    height: 7px;
+    overflow: hidden;
+
+    background: #ececf2;
+    border-radius: 999px;
+}
+
+.attendance-progress-bar {
+    height: 100%;
+    border-radius: inherit;
+}
+
+.attendance-good {
+    background: var(--success);
+}
+
+.attendance-warning {
+    background: var(--warning);
+}
+
+.attendance-danger {
+    background: var(--danger);
+}
+
+.attendance-meta {
+    display: flex;
+    justify-content: space-between;
+
+    margin-top: 6px;
+
+    color: var(--text-muted);
+    font-size: 0.68rem;
+}
+
+/* =========================
+   GPA
+========================= */
+
+.gpa-display {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+
+    padding: 18px;
+
+    background: var(--primary-soft);
+    border-radius: 12px;
+}
+
+.gpa-number {
+    color: var(--primary);
+    font-size: 2.5rem;
+    font-weight: 800;
+    line-height: 1;
+}
+
+.gpa-label {
+    color: var(--text-secondary);
+    font-size: 0.76rem;
+}
+
+/* =========================
+   GRADES
+========================= */
+
+.grade-card {
+    height: 100%;
+
+    padding: 20px;
+
+    background: var(--surface);
+    border: 1px solid var(--border);
+    border-radius: var(--radius-md);
+}
+
+.grade-header {
+    display: flex;
+    justify-content: space-between;
+    gap: 15px;
+}
+
+.grade-value {
+    color: var(--primary);
+    font-size: 1.5rem;
+    font-weight: 800;
+}
+
+.grade-breakdown {
+    margin-top: 18px;
+}
+
+.grade-row {
+    display: flex;
+    justify-content: space-between;
+
+    padding: 8px 0;
+
+    border-bottom: 1px solid var(--border);
+
+    font-size: 0.76rem;
+}
+
+.grade-row:last-child {
+    border-bottom: 0;
+}
+
+.grade-row span:first-child {
+    color: var(--text-secondary);
+}
+
+.grade-row span:last-child {
+    font-weight: 700;
+}
+
+/* =========================
+   TIMETABLE
+========================= */
+
+.timetable {
+    min-width: 760px;
+    margin: 0;
+}
+
+.timetable th {
+    background: var(--background);
+    color: var(--text-secondary);
+
+    font-size: 0.72rem;
+    font-weight: 700;
+    text-transform: uppercase;
+}
+
+.timetable td {
+    min-width: 130px;
+    height: 90px;
+
+    vertical-align: top;
+
+    border-color: var(--border);
+}
+
+.time-cell {
+    color: var(--text-muted);
+    font-size: 0.7rem;
+    font-weight: 700;
+}
+
+.timetable-class {
+    padding: 9px;
+
+    background: var(--primary-soft);
+    border-left: 3px solid var(--primary);
+    border-radius: 7px;
+}
+
+.timetable-class strong {
+    display: block;
+    color: var(--primary);
+    font-size: 0.75rem;
+}
+
+.timetable-class span {
+    display: block;
+    color: var(--text-secondary);
+    font-size: 0.65rem;
+}
+
+/* =========================
+   FILTERS
+========================= */
+
+.task-filters {
+    display: flex;
+    gap: 15px;
+}
+
+.filter-group {
+    width: 180px;
+}
+
+.filter-group label {
+    display: block;
+    margin-bottom: 5px;
+
+    color: var(--text-secondary);
+    font-size: 0.72rem;
+    font-weight: 600;
+}
+
+/* =========================
+   EMPTY STATES
+========================= */
+
+.empty-state {
+    padding: 35px 20px;
+
+    color: var(--text-muted);
+    text-align: center;
+}
+
+.empty-state i {
+    display: block;
+
+    margin-bottom: 10px;
+
+    font-size: 2rem;
+}
+
+.empty-state strong {
+    display: block;
+
+    color: var(--text-secondary);
+    font-size: 0.9rem;
+}
+
+.empty-state span {
+    font-size: 0.75rem;
+}
+
+/* =========================
+   RESPONSIVE COMPONENTS
+========================= */
+
+@media (max-width: 575.98px) {
+
+    .content-card {
+        padding: 17px;
+    }
+
+    .card-header-custom {
+        align-items: flex-start;
+    }
+
+    .class-item {
+        align-items: flex-start;
+    }
+
+    .class-time {
+        min-width: 75px;
+    }
+
+    .class-room {
+        display: none;
+    }
+
+    .task-filters {
+        flex-direction: column;
+    }
+
+    .filter-group {
+        width: 100%;
+    }
+}

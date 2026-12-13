@@ -1,0 +1,35 @@
+/*
+  Uni Life OS – Custom Styles
+  Minimal custom CSS; Bootstrap handles most styling.
+*/
+
+/* Smooth transitions for interactive elements */
+.btn,
+.form-control,
+.form-select,
+.nav-link {
+  transition: all 0.15s ease-in-out;
+}
+
+/* Slightly rounded cards for a modern look */
+.card {
+  border-radius: 0.75rem;
+}
+
+/* Active route highlight in navbar */
+.nav-link.active {
+  font-weight: 600;
+  background-color: rgba(255, 255, 255, 0.15);
+  border-radius: 0.375rem;
+}
+
+/* Empty state text */
+.empty-state {
+  color: #6c757d;
+  font-style: italic;
+}
+
+/* Utility: hide section helper (Bootstrap already has d-none, but explicit) */
+.route-section {
+  /* Sections are toggled via d-none class in JS */
+}

@@ -1,0 +1,190 @@
+/*
+ * University Life OS
+ * Responsive stylesheet.
+ *
+ * Adjustments for:
+ * - Tablets
+ * - Mobile devices
+ * - Small screens
+ */
+
+@media (max-width: 1199.98px) {
+
+    .main-content {
+        padding-right: 24px;
+        padding-left: 24px;
+    }
+
+    .page-intro {
+        align-items: flex-start;
+    }
+
+    .quick-actions {
+        grid-template-columns: 1fr 1fr;
+    }
+}
+
+
+@media (max-width: 991.98px) {
+
+    .main-content {
+        margin-left: 0;
+        padding: 0 20px 32px;
+    }
+
+    .app-view {
+        padding-top: 25px;
+    }
+
+    .page-intro {
+        margin-bottom: 22px;
+    }
+
+    .topbar {
+        display: none !important;
+    }
+
+    .mobile-header {
+        display: flex !important;
+    }
+
+    .content-card {
+        padding: 18px;
+    }
+}
+
+
+@media (max-width: 767.98px) {
+
+    body {
+        font-size: 14px;
+    }
+
+    .main-content {
+        padding-right: 14px;
+        padding-left: 14px;
+    }
+
+    .page-intro {
+        flex-direction: column;
+        align-items: stretch;
+        gap: 15px;
+    }
+
+    .page-intro .btn {
+        width: 100%;
+    }
+
+    .page-intro h2 {
+        font-size: 1.5rem;
+    }
+
+    .stat-card {
+        min-height: 105px;
+        padding: 16px;
+    }
+
+    .stat-value {
+        font-size: 1.4rem;
+    }
+
+    .card-header-custom {
+        align-items: flex-start;
+    }
+
+    .schedule-item {
+        gap: 10px;
+    }
+
+    .schedule-time {
+        flex-basis: 70px;
+        font-size: 0.64rem;
+    }
+
+    .schedule-status {
+        display: none;
+    }
+
+    .quick-actions {
+        grid-template-columns: 1fr;
+    }
+
+    .filter-bar {
+        align-items: stretch;
+        flex-direction: column;
+    }
+
+    .filter-select {
+        width: 100%;
+    }
+
+    .task-card {
+        align-items: flex-start;
+    }
+
+    .task-due {
+        display: none;
+    }
+
+    .task-actions {
+        flex-direction: column;
+    }
+
+    .attendance-stats {
+        gap: 16px;
+    }
+
+    .gpa-summary-card {
+        min-height: 125px;
+    }
+}
+
+
+@media (max-width: 479.98px) {
+
+    .content-card {
+        padding: 15px;
+        border-radius: 14px;
+    }
+
+    .stat-card {
+        border-radius: 14px;
+    }
+
+    .course-card {
+        padding: 17px;
+    }
+
+    .course-meta {
+        grid-template-columns: 1fr;
+        gap: 9px;
+    }
+
+    .attendance-card {
+        padding: 17px;
+    }
+
+    .attendance-big {
+        font-size: 1.7rem;
+    }
+
+    .task-card {
+        padding: 13px;
+    }
+
+    .task-card-description {
+        display: none;
+    }
+
+    .modal-body {
+        padding: 18px;
+    }
+
+    .modal-header {
+        padding: 17px 18px 13px;
+    }
+
+    .modal-footer {
+        padding: 13px 18px 17px;
+    }
+}
